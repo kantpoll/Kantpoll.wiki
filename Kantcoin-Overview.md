@@ -1,5 +1,3 @@
-# Help
-
 ## Possible uses
 
 To make research institutes more reliable by preventing them from manipulating opinion polls.
