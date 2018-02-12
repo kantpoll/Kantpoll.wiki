@@ -12,7 +12,7 @@ To make elections transparent and not subject to censorship, since they are dece
 
 We think that users should download only one desktop app. It will include a local server for interaction with IPFS and Geth, a Chrome extension (which also works on Mozilla Firefox and Opera) and the IPFS and Geth binary files.
 
-## Voters registration
+## Voter registration
 
 Most of the e-voting systems today rely on authentication by verifying user's face and id photos. In our project, we currently have authentication by mobile number and email (still to be implemented) through the Facebook Account Kit service. 
 In order to make this work, we have created the role of the "login provider", a service that is external to the open-source project (kantcoin.org). In our case (kantcoin.com), a service that uses Amazon's Lambda and DynamoDB. 
