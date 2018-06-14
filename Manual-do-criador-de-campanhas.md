@@ -39,6 +39,8 @@ Assista esse [vídeo](https://www.youtube.com/watch?v=JVGMO7cArDg).
 
 Campanhas eleitorais apresentam etapas bem definidas:
 1. Crie a campanha.
+    1. [Opcional/avançado] Insira administradores de grupo (para maior escalabilidade).
+    2. [Opcional/avançado] Insira observadores eleitorais (para maior transparência).
 2. Crie as categorias de grupo (exemplo: homens, mulheres, anônimo).
 3. Adicione certa quantidade de grupos de cada categoria. Lembre-se que cada grupo pode ter até 15 eleitores (atualmente).
     1. Se necessário, adicione mais grupos. (A próxima versão do *Kantcoin Server* virá com a taxa de ocupação dos grupos de cada categoria, a fim de facilitar a administração dos grupos)
@@ -52,11 +54,26 @@ Campanhas eleitorais apresentam etapas bem definidas:
     1. Os candidatos poderão criar uma página pessoal (estilo blog) que ficará na rede IPFS, para isso eles precisarão baixar o *Kantcoin Server*, localizar a campanha, ir em "Meu perfil" e editar suas páginas e informações pessoais.
     2. Essa página deverá ser informada ao criador da campanha para que ele a adicione no campo "Inserir candidatos".
     3. Por enquanto, no endereço Ethereum dos candidatos, pode-se colocar 0x0, pois essa funcionalidade estará disponível somente a partir da versão *beta* do *Kantcoin Server*.
+    4. Se algum candidato (bem como categoria de grupo, questão ou partido) for inserido incorretamente, o criador da campanha precisará ir na barra de tarefas do Windows, clicar com o botão direito no ícone do *Kantcoin Server*, clicar em "Files", abrir a pasta "Profiles", abrir a pasta com o id da campanha, abrir o arquivo relativo à informação inserida incorretamente, apagar todos os dados desse arquivo e depois inserir todos os candidatos novamente. Tente não errar na inserção desses dados. Em uma próxima versão, trabalharemos para tornar essa correção mais fácil.
 7. [Opcional] Insira os partidos e as questões (que são discussões nas redes sociais sobre temas relacionados à campanha).
 
 *As últimas etapas devem ser seguidas exatamente nessa ordem.*
 
-## Como adicionar administradores (avançado)
+8. Eleitores votam em seus candidatos.
+9. Após todos os eleitores terem votado, o criador da campanha deverá ir na aba "Rede" e clicar em "Enviar votos".
+    1. Caso os votos tenham sido enviados corretamente, os eleitores verão um duplo *check* na linha dos seus candidatos.
+    2. Mas, caso algum voto tenha sido enviado incorretamente, o eleitor verá um botão para reportar o erro. Obs.: Por enquanto, o papel de validador da campanha (uma espécie de entidade fiscalizadora independente do criador da campanha) ainda não está totalmente implementado. 
+10. Logo após ter enviado os votos, o criador deverá ir na aba "Turnos" e, então, clicar no botão "Parar".
+    1. A finalidade dessa etapa é permitir que os eleitores reportem os erros. Contudo, esta funcionalidade não está totalmente implementada, conforme foi dito acima.
+11. Clicar em "Fechar" o turno.
+12. Ir para a aba "Rede", clicar em "Pré-finalizar", aguardar alguns segundos (ou minutos, dependendo da quantidade de eleitores e nós da rede), e, então, clicar em "Finalizar".
+13. [Opcional/avançado] Caso se queira permitir que os eleitores possam cancelar os seus votos enviados:
+    .1 Abrir o console (da mesma forma que se fez para adicionar os nós observadores), digitar "the_contract.defineCanCancel(true)".
+    .2 Para retirar essa permissão de cancelar os votos, digitar "the_contract.defineCanCancel(false)".
+    .3 Para verificar quantos cancelamentos cada candidato recebeu, ir para "Turnos" e clicar em "Exportar para XLSX".
+14. Voltar para a etapa 5 e criar um novo turno, se for o caso.
+
+## Como adicionar administradores de grupo (avançado)
 
 ## Como adicionar nós observadores (avançado)
 
@@ -67,5 +84,7 @@ Em cada nó, deve-se abrir o console (clicando-se com o botão direito no ícone
 Feito isso, em cada nó, deve-se localizar a campanha que se deseja observar, digitando o seu endereço IPFS no campo de pesquisa. Lembre-se de que o número de nós observadores não deverá ser maior que o número de nós da campanha que foi definido no momento de criação da mesma.
 
 Pronto, os nós tentarão se conectar automaticamente, formando uma rede blockchain. Para verificar se os nós se conectaram corretamente, digite no console "the_contract.chairperson()", se tudo estiver OK, aparecerá um valor diferente de um monte de zeros.
+
+
 
 
