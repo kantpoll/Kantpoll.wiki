@@ -29,7 +29,7 @@ Se a campanha for pequena, ele poderá deixar em branco os campos com o prefixo,
 
 Se a campanha tiver um número razoavelmente grande de eleitores, digamos, mais de cinco mil, o criador poderá usar o e-mail institucional de sua organização para validar os eleitores. Vamos dar um exemplo. O criador de uma eleição que envolva todos os alunos, professores e funcionários de uma universidade poderia usar como sufixo de validação "@suauniversidade.br" ou "@eleicao2018.suauniversidade.br".
 
-Tratar de eleições de grande porte foge do escopo deste manual. Caso você precise de ajuda quanto a organizar uma eleição desse tipo, entre em contato conosco pelo e-mail contact@kantcoin.org.
+Tratar de eleições de grande porte foge do escopo deste manual. Caso sua organização precise de ajuda para organizar uma eleição desse tipo, entre em contato conosco pelo e-mail contact@kantcoin.org.
 
 ## Como criar uma campanha
 
@@ -42,13 +42,19 @@ Campanhas eleitorais apresentam etapas bem definidas:
 2. Crie as categorias de grupo (exemplo: homens, mulheres, anônimo).
 3. Adicione certa quantidade de grupos de cada categoria. Lembre-se que cada grupo pode ter até 15 eleitores (atualmente).
     1. Se necessário, adicione mais grupos. (A próxima versão do *Kantcoin Server* virá com a taxa de ocupação dos grupos de cada categoria, a fim de facilitar a administração dos grupos)
-4. Insira um turno.
-    1. Pode haver até cinco turnos. Turnos de doação serão possíveis na versão *beta* do Kantcoin Server*, por enquanto, apenas turnos "normais" podem ser criados.
+4. Convide os eleitores a participarem da campanha e a escolherem um grupo.
+    1. Faça isso compartilhando o link da campanha com eles. Esse link pode ser encontrado na página "Campanha" logo abaixo das "Informações básicas".
+5. Insira um turno.
+    1. Pode haver até cinco turnos. Turnos de doação serão possíveis na versão *beta* do *Kantcoin Server*, por enquanto, apenas turnos "normais" podem ser criados.
     2. O nome do turno deve ser pequeno (até 32 caracteres, sendo permitido apenas letras, números e alguns sinais de pontuação)
     3. Quando o turno é criado ele fica automaticamente ativo.
-5. Insira os candidatos (obs. o link da imagem do candidato deverá terminar com uma extensão de arquivo de imagem (ex. jpg, png, bmp)
+6. Insira os candidatos (obs. o link da imagem do candidato deverá terminar com uma extensão de arquivo de imagem (ex. jpg, png, bmp)
     1. Os candidatos poderão criar uma página pessoal (estilo blog) que ficará na rede IPFS, para isso eles precisarão baixar o *Kantcoin Server*, localizar a campanha, ir em "Meu perfil" e editar suas páginas e informações pessoais.
     2. Essa página deverá ser informada ao criador da campanha para que ele a adicione no campo "Inserir candidatos".
+    3. Por enquanto, no endereço Ethereum dos candidatos, pode-se colocar 0x0, pois essa funcionalidade estará disponível somente a partir da versão *beta* do *Kantcoin Server*.
+7. [Opcional] Insira os partidos e as questões (que são discussões nas redes sociais sobre temas relacionados à campanha).
+
+*As últimas etapas devem ser seguidas exatamente nessa ordem.*
 
 ## Como adicionar administradores (avançado)
 
