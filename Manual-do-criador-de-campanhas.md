@@ -1,6 +1,4 @@
-# Manual do criador de campanhas
-
-## Do que se trata tudo isso?
+## Introdução
 
 Campanha eleitoral é o período em que os candidatos apresentam seus projetos e propostas para a população. Ao final desse período, os eleitores são chamados para escolher seus representantes.
 Não existem muitos softwares livres para se criar e administrar eleições, talvez por que os ganhos financeiros sejam poucos e o trabalho, muito, para desenvolver tal software.
@@ -22,4 +20,31 @@ Existem outros diferenciais. Estamos propondo um papel mais ativo para os observ
 Também estamos usando uma propriedade do algoritmo criptográfico URS (Unique Ring Signatures) que permite traçar um perfil demográfico dos eleitores de cada candidato sem violar o anonimato dos eleitores.
 
 Por fim, estamos trabalhando para tornar o projeto mais escalável ao dividir parte do processamento e do fornecimento de informações sobre a campanha entre diversos nós da rede.
+
+## Antes de criar a campanha
+
+O criador, antes de qualquer outra coisa, precisa ter uma ideia da quantidade de eleitores que participarão da campanha, quais serão as categorias de grupo de eleitor que ele criará (por exemplo, homens e mulheres), se haverá grupos anônimos, se haverá observadores eleitorais, qual será a data inicial e final da eleição e se há um site oficial da campanha.
+
+Se a campanha for pequena, ele poderá deixar em branco os campos com o prefixo, sufixo e expressão regular de validação dos eleitores e adicionar posteriormente o e-mail (ou telefone) de cada eleitor.
+
+Se a campanha tiver um número razoavelmente grande de eleitores, digamos, mais de cinco mil, o criador poderá usar o e-mail institucional de sua organização para validar os eleitores. Vamos dar um exemplo. O criador de uma eleição que envolva todos os alunos, professores e funcionários de uma universidade poderia usar como sufixo de validação "@suauniversidade.br" ou "@eleicao2018.suauniversidade.br".
+
+Tratar de eleições de grande porte foge do escopo deste manual. Caso você precise de ajuda quanto a organizar uma eleição desse tipo, entre em contato conosco pelo e-mail contact@kantcoin.org.
+
+## Como criar uma campanha
+
+Assista esse [vídeo](https://www.youtube.com/watch?v=JVGMO7cArDg).
+
+## Como adicionar nós observadores (avançado)
+
+Após criada uma campanha, nós observadores podem ser adicionados facilmente. Basta instalar o *Kantcoin Server* em cada uma das máquinas que funcionarão como observadores, fazer login, definir o IP do enode, na página de configurações, e os três últimos digitos da porta do enode. Esses três últimos dígitos devem ser diferentes de 001, que é reservado para o criador da campanha, e devem ser únicos para cada nó.
+
+Em cada nó, deve-se abrir o console (clicando-se com o botão direito no ícone do programa na barra de tarefas do Windows), digitar "whatIsMyEnode()" e depois "enode_without_ip", copiar o valor que aparece, alterar "[::]" pelo IP, e então inserir esse valor no campo "Enviar observadores eleitorais", da aba "Rede", no computador do criador da campanha. Até o momento, testamos apenas IPs de rede privada para configurar os nós.
+
+Feito isso, em cada nó, deve-se localizar a campanha que se deseja observar, digitando o seu endereço IPFS no campo de pesquisa. Lembre-se de que o número de nós observadores não deverá ser maior que o número de nós da campanha que foi definido no momento de criação da mesma.
+
+Pronto, os nós tentarão se conectar automaticamente, formando uma rede blockchain. Para verificar se os nós se conectaram corretamente, digite no console "the_contract.chairperson()", se tudo estiver OK, aparecerá um valor diferente de um monte de zeros.
+
+## Administrando uma campanha
+
 
