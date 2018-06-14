@@ -41,14 +41,14 @@ Campanhas eleitorais apresentam etapas bem definidas:
 1. Crie a campanha.
 2. Crie as categorias de grupo (exemplo: homens, mulheres, anônimo).
 3. Adicione certa quantidade de grupos de cada categoria. Lembre-se que cada grupo pode ter até 15 eleitores (atualmente).
-⋅⋅1. Se necessário, adicione mais grupos. (A próxima versão do *Kantcoin Server* virá com a taxa de ocupação dos grupos de cada categoria, a fim de facilitar a administração dos grupos)
+    1. Se necessário, adicione mais grupos. (A próxima versão do *Kantcoin Server* virá com a taxa de ocupação dos grupos de cada categoria, a fim de facilitar a administração dos grupos)
 4. Insira um turno.
-⋅⋅1. Pode haver até cinco turnos. Turnos de doação serão possíveis na versão *beta* do Kantcoin Server*, por enquanto, apenas turnos "normais" podem ser criados.
-⋅⋅2. O nome do turno deve ser pequeno (até 32 caracteres, sendo permitido apenas letras, números e alguns sinais de pontuação)
-⋅⋅3. Quando o turno é criado ele fica automaticamente ativo.
+    1. Pode haver até cinco turnos. Turnos de doação serão possíveis na versão *beta* do Kantcoin Server*, por enquanto, apenas turnos "normais" podem ser criados.
+    2. O nome do turno deve ser pequeno (até 32 caracteres, sendo permitido apenas letras, números e alguns sinais de pontuação)
+    3. Quando o turno é criado ele fica automaticamente ativo.
 5. Insira os candidatos (obs. o link da imagem do candidato deverá terminar com uma extensão de arquivo de imagem (ex. jpg, png, bmp)
-⋅⋅1. Os candidatos poderão criar uma página pessoal (estilo blog) que ficará na rede IPFS, para isso eles precisarão baixar o *Kantcoin Server*, localizar a campanha, ir em "Meu perfil" e editar suas páginas e informações pessoais.
-⋅⋅2. Essa página deverá ser informada ao criador da campanha para que ele a adicione no campo "Inserir candidatos".
+    1. Os candidatos poderão criar uma página pessoal (estilo blog) que ficará na rede IPFS, para isso eles precisarão baixar o *Kantcoin Server*, localizar a campanha, ir em "Meu perfil" e editar suas páginas e informações pessoais.
+    2. Essa página deverá ser informada ao criador da campanha para que ele a adicione no campo "Inserir candidatos".
 
 ## Como adicionar administradores (avançado)
 
