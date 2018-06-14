@@ -35,10 +35,11 @@ Tratar de eleições de grande porte foge do escopo deste manual. Caso sua organ
 
 Assista esse [vídeo](https://www.youtube.com/watch?v=JVGMO7cArDg).
 
-## Administrando uma campanha
+## Gerenciando uma campanha
 
-Campanhas eleitorais apresentam etapas bem definidas:
-1. Crie a campanha.
+Para gerenciar uma campanha, clique no botão "Gerenciar", no topo da página da campanha, e siga as etapas abaixo:
+
+1. [Opcional] Inserir outros nós na rede.
     1. [Opcional/avançado] Insira administradores de grupo (para maior escalabilidade).
     2. [Opcional/avançado] Insira observadores eleitorais (para maior transparência).
 2. Crie as categorias de grupo (exemplo: homens, mulheres, anônimo).
