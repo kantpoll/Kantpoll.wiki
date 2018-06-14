@@ -1,0 +1,17 @@
+# Manual do criador de campanhas
+
+## Do que se trata tudo isso?
+
+Campanha eleitoral é o período em que os candidatos apresentam seus projetos e propostas para a população. Ao final desse período, os eleitores são chamados para escolher seus representantes.
+Não existem muitos softwares livres para se criar e administrar eleições, talvez por que os ganhos financeiros sejam poucos e o trabalho, muito, para desenvolver tal software.
+
+O projeto se encontra em estágio *alpha*, isto quer dizer que algumas funcionalidades ainda não foram implementadas. Por exemplo, o módulo de microdoações, que permitirá que os eleitores façam pequenas doações anônimas para seus candidatos. Apesar de serem anônimas, haverá transparência quanto o montante recebido por cada candidato, a fim de coibir fraudes e caixa-dois.
+Embora o projeto não esteja completo, ele é funcional e possui alguns diferenciais em relação às poucas alternativas existentes. A primeira delas é uma preocupação extrema com a segurança e o anonimato dos eleitores. Por esse motivo, a comunicação entre os eleitores e o(s) servidor(es) da campanha ocorre via Tor Hidden Services, além disso, essa comunicação é criptografada com um algorítmo resistente a computadores quânticos chamado NTRU.
+Nenhum script externo à campanha é chamado na página que armazena o voto dos eleitores, por isso não há propagandas do Google AdSense ou botões de curtir do Facebook. A Política de Segurança de Conteúdo (CSP) da página é a mais restritiva possível, se fosse mais, alguns scripts deixariam de funcionar. Foi feito um esforço para obfuscar as variáveis mais sensíveis do código e a chave do usuário é gerada a partir de um mnemônico contido em um arquivo chamado cofre, da senha e do nome de usuário. Apesar desses esforços, sabemos que nenhum código é invunerável (especialmente se um hacker tiver acessso ao computador ou ao celular do usuário) _ desconfie dos projetos ou dos especialistas que afirmam o contrário.
+Sabendo que nosso projeto pode ter vulnerabilidades, decidimos expor seu código, para que outras pessoas possam encontrar e apontar suas falhas.
+Outra preocupação relacionada com a segurança do eleitor é a possibilidade de compra de votos e de coação. Esse ponto costuma ser ignorado pelos projetos de e-voting, mas está sendo tratado pelo nosso projeto na etapa de cancelamento de votos.
+Muitos projetos de e-voting esbarram no problema do registro de eleitores. Tentamos resolver isso de três maneiras, cada uma delas adequada a campanhas de porte diferente. Para pequenas campanhas, estamos permitindo o cadastro direto dos eleitores. Para campanhas médias, sugerimos que os criadores de campanham usem um servidor de e-mail com um domínio próprio e usem também nosso provedor de login. Para grandes campanhas, sugerimos que o criador de campanha crie seu próprio provedor de login, o qual deverá ser baseado no nosso.
+Existem outros diferenciais. Estamos propondo um papel mais ativo para os observadores eleitorais, usando a propriedade dos blockchains de serem transparentes e quase imutáveis em seus registros.
+Também estamos usando uma propriedade do algoritmo criptográfico URS para permitir traçar um perfil demográfico dos eleitores de um candidato sem violar o anonimato dos eleitores.
+Por fim, estamos tentando tornar o projeto mais escalável ao dividir parte do processamento e fornecimento de informações entre diversos nós da rede. 
+O projeto é bastante ambicioso, com a ajuda de colaboradores da comunidade open-source, poderá ajudar a fortalecer a nossa democracia.
